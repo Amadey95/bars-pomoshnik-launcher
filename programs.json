@@ -1,0 +1,73 @@
+{
+  "catalog_version": 1,
+  "programs": [
+    {
+      "id": "shkola",
+      "title": "Школа здоровья",
+      "description": "Оказывает и подписывает занятия школы по списку пациентов",
+      "features": [
+        "Сама находит занятия в дневнике",
+        "Заполняет услуги по настройкам врача",
+        "Подписывает документы ЭЦП"
+      ],
+      "letter": "Ш",
+      "color": "#2e7d32",
+      "license_name": "БАРС-школа",
+      "repo": "Amadey95/bars-shola-2.0-versia",
+      "exe": "BARS_shkola2.exe",
+      "status": "active",
+      "order": 10
+    },
+    {
+      "id": "signer",
+      "title": "Подписант",
+      "description": "Подписывает накопившиеся документы приёмов пачкой",
+      "features": [
+        "Отбирает неподписанные документы",
+        "Формирует и подписывает ЭЦП",
+        "Журнал подписаний"
+      ],
+      "letter": "П",
+      "color": "#1565c0",
+      "license_name": "БАРС-подписант",
+      "repo": "Amadey95/bars-signer",
+      "exe": "BARS_signer.exe",
+      "status": "active",
+      "order": 20
+    },
+    {
+      "id": "obrashenie",
+      "title": "Обращения",
+      "description": "Новая версия «Обращений» готовится — появится здесь, как только выйдет",
+      "features": [
+        "Открывает обращения по списку",
+        "Заполняет услуги и направления",
+        "Подписывает ЭЦП"
+      ],
+      "letter": "О",
+      "color": "#6a1b9a",
+      "license_name": "БАРС-обращение",
+      "repo": "Amadey95/Bars-obrashenie",
+      "exe": "BARS_obrashenie.exe",
+      "status": "soon",
+      "order": 30
+    },
+    {
+      "id": "d_uchet",
+      "title": "Д-учёт",
+      "description": "Диспансерное наблюдение: контрольные карты и эпикризы",
+      "features": [
+        "Контрольные карты пациентов",
+        "Даты явок и план наблюдения",
+        "Эпикризы ДН на подпись"
+      ],
+      "letter": "Д",
+      "color": "#ef6c00",
+      "license_name": "БАРС-д-учёт",
+      "repo": "",
+      "exe": "",
+      "status": "soon",
+      "order": 40
+    }
+  ]
+}
