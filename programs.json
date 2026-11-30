@@ -55,7 +55,7 @@
     {
       "id": "d_uchet",
       "title": "Д-учёт",
-      "description": "Диспансерное наблюдение: контрольные карты и эпикризы",
+      "description": "",
       "features": [
         "Контрольные карты пациентов",
         "Даты явок и план наблюдения",
@@ -68,6 +68,19 @@
       "exe": "",
       "status": "soon",
       "order": 40
+    },
+    {
+      "id": "neotlozhka",
+      "title": "Неотложка",
+      "description": "",
+      "features": [],
+      "letter": "Н",
+      "color": "#c62828",
+      "license_name": "БАРС-неотложка",
+      "repo": "",
+      "exe": "",
+      "status": "soon",
+      "order": 50
     }
   ]
 }
