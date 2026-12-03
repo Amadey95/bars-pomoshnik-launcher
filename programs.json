@@ -68,14 +68,18 @@
     {
       "id": "neotlozhka",
       "title": "Неотложка",
-      "description": "",
-      "features": [],
+      "description": "Протоколы неотложной помощи по журналу: регистрация, шаблон, подпись и сохранение",
+      "features": [
+        "Список из журнала «Неотложная помощь» (РЭМД)",
+        "Шаблон по полу и возрасту, врач, дата и время",
+        "Подпись СЭМД и сохранение протокола"
+      ],
       "letter": "Н",
       "color": "#c62828",
       "license_name": "БАРС-неотложка",
-      "repo": "",
-      "exe": "",
-      "status": "soon",
+      "repo": "Amadey95/neotlochka",
+      "exe": "BARS_neotlozhka.exe",
+      "status": "active",
       "order": 50
     }
   ]
