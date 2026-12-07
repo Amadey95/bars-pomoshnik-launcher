@@ -63,7 +63,7 @@
       "repo": "",
       "exe": "",
       "status": "soon",
-      "order": 40
+      "order": 50
     },
     {
       "id": "neotlozhka",
@@ -80,7 +80,7 @@
       "repo": "Amadey95/neotlochka",
       "exe": "BARS_neotlozhka.exe",
       "status": "active",
-      "order": 50
+      "order": 40
     }
   ]
 }
